@@ -7,6 +7,15 @@ It runs the original game: a small plugin patches it in memory when it starts.
 > **Beta.** The mod is played and tested, but not on many machines yet. Diagnostics are on, so the log
 > is detailed: please send it with any problem (see *Reporting a problem*).
 
+## Project goals
+
+1. Bring the game back to full working order and make it as stable as possible on modern systems.
+2. Where possible, restore what the developers intended but did not finish.
+3. Optionally rework the gameplay to make it more comfortable, deeper and more responsive.
+4. Bring back the multiplayer: it is off by default, but you can already try it with `[Net] Enabled=1` in the ini file.
+5. Make the mod run on Windows 98 (not done yet).
+6. A launcher where every fix and balance change can be set up to your taste (not done yet).
+
 ## What it does
 
 Crash and hang fixes, many game bugs fixed, comfort features, restored cut content, reworked rules and
