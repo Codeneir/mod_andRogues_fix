@@ -1,0 +1,82 @@
+Wizards & Warriors - andRogues mod v16.97 beta (GOG): fixes and mod
+=================================================================
+
+Everything is patched in memory: game files and saves are not changed.
+Every change can be turned off in mod_andRogues_fix.ini, one by one or by group ([Groups]).
+
+
+STABILITY AND GRAPHICS
+- Many crashes and hangs fixed: starting outside the game folder, text and model
+  drawing, town map clicks, Alt+F4, multiplayer.
+- Frame rate cap (60 fps): lifts and platforms no longer drop the party, no wasted CPU.
+- Modern mice: high-rate mice work, the cursor behaves, no exclusive mouse capture.
+- Direct3D: rain is visible (it was never drawn in this mode).
+- Shop and guild strips: the scroll arrows are shown only when there is something to scroll to ([QoL] ListArrowsHide).
+- Loading a saved game from town when the progress since the last save would be lost asks first, also after restarting the game ([QoL] TownLoadWarning).
+- The master volume slider now also sets the music volume ([Bugfix] MasterAffectsMusic).
+- Mana bar in the colour of the selected spell's school; stamina is yellow ([QoL] ManaBarColors, off by default).
+- Direct3D: an item held in the inventory stays on top of the mini view, the hero doll and
+  the buttons, and moves without a trail.
+- Direct3D: correct mouse in large windows, working Alt+Tab and Windows keys, sharper
+  model textures, less flicker, smoother frames.
+- Crash protection: a failing mod change turns itself off instead of crashing the game.
+- Diagnostic log and crash dumps for bug reports.
+
+BUG FIXES
+- Quests and NPCs: broken rewards, repeatable rewards and endless wishes fixed; quest
+  items no longer lost in walls or in full inventories; NPCs remember what you did.
+- Exploits closed: buying back or stealing quest items, endless merchant profit,
+  farming summoned creatures, trading from across the map.
+- Training: every level-up counts, even when several come at once.
+- Warlocks also get the Sun and Stone spell books.
+- Long skill and trait lists no longer break the screen - they scroll.
+- Carrying capacity, Gallantry, Leadership and other values calculated correctly.
+- Pause, options and saving stop the game clock.
+- Misplaced level objects corrected.
+- Many small interface glitches: stuck buttons, stale gold amounts, grey portraits,
+  overlapping text, missing sounds.
+
+COMFORT
+- Hero screen shows real combat values: Hit, Damage, Armor, Parry per hand.
+- Hints for stats, abilities, skills, traits, spells and options.
+- Quick save and quick load keys, more save slots, save deletion.
+- WASD key layout, hero selection with number keys, keys keep working on hero screens.
+- Map dragging, town panorama with keys and wheel, real-time mode remembered.
+- Spell list kept between trips; good spells cast on heroes with a simple click.
+- Selection moves on when a hero is disabled; Shift+Tab goes back.
+- Better text readability: spacing, shadows, wrapping.
+- Item role icons, wear frames in the backpack, separate stacks for identified items.
+- NPCs stand still while you talk to them.
+- Heroes comment on what happens to them.
+
+RESTORED CONTENT
+- Cut dialogue lines returned (Cet, Elyssia, Haleabus, Kol and others).
+- Traits that could not be obtained are sold in guilds.
+- Incantation can be learned by advanced magic classes.
+- Alignment works: choices shift it, heroes get titles.
+- Unused sounds, thunder and the town bell are heard again.
+- Forgotten creatures and items appear in the world.
+
+NEW AND REWORKED RULES
+- Traps: a real disarming mini-game, shared identification, forced chests damage loot.
+- Scout opens the map and gives a radar; Athletics affects air, running and carrying.
+- Fatigue in combat, aging heroes, time running in town.
+- Magic: circle mastery, Sun and Moon by day and night, good and evil schools,
+  reworked spells (Mindleech, Pain, Stink Bomb, Haste and Slow and more).
+- Music skill powers instruments; Shields and second weapon work; shield cover for allies.
+- Weather: more frequent rain and storms that change elemental damage.
+- Ladders can be climbed up and down.
+- Fair turn-based combat, no fast-forwarding through fights.
+- Fixed chests, locks and traps: reloading does not reroll them.
+- Insane and charmed heroes act on their own; monster thieves really steal.
+
+BALANCE
+- Axes, maces and two-handed weapons brought up to swords; throwing weapons fixed.
+- Stronger Ranger (Hawk's Brow), weaker racial resistances, Hard difficulty for all.
+- Longer and more frequent conditions on heroes, extra conditions from exotic creatures.
+- Economy: Presence discounts, capped starting gold, NPC purses, temple mana.
+
+MULTIPLAYER (testing stage, off by default - turn on with [Net] Enabled=1 in mod_andRogues_fix.ini)
+- The Multiplayer button and connection wizard are back (TCP/IP).
+- One shared party, several heroes per player, smooth movement of others.
+- Many network crashes and desyncs fixed; the game continues if the host leaves.
