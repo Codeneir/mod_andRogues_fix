@@ -1,3 +1,5 @@
+<p align="center"><img src="images/banner.png" alt="andRogues mod for Wizards &amp; Warriors" width="100%"></p>
+
 # Wizards & Warriors — andRogues mod (beta)
 
 An unofficial fix and gameplay mod for **Wizards & Warriors** (Heuristic Park, 2000), GOG release.
@@ -21,6 +23,17 @@ It runs the original game: a small plugin patches it in memory when it starts.
 Crash and hang fixes, many game bugs fixed, comfort features, restored cut content, reworked rules and
 balance, and the original multiplayer brought back (testing stage, off by default).
 The full list is in [CHANGELOG.txt](CHANGELOG.txt).
+
+## Screenshots
+
+<p>
+<img src="images/screenshot1.png" width="49%" alt="">
+<img src="images/screenshot2.png" width="49%" alt="">
+</p>
+<p>
+<img src="images/screenshot3.png" width="49%" alt="">
+<img src="images/screenshot4.png" width="49%" alt="">
+</p>
 
 ## Requirements
 
