@@ -1,5 +1,26 @@
-Wizards & Warriors - andRogues mod v16.97 beta (GOG): fixes and mod
-=================================================================
+Wizards & Warriors - andRogues mod v17 beta (GOG): fixes and mod
+==================================================================
+
+WHAT'S NEW IN v17 (26.12.2026)
+- One build for Windows 98 to 11. Two archives: Windows 7-11 (with dgVoodoo) and Windows 98-XP.
+- Runs on real Windows 98 SE hardware (Pentium II 350): the GOG mouse that froze Windows 98 is
+  replaced by the mouse of the official 1.0 patch, safer sound start.
+- The mod's own small loader (dinput.dll) on every system instead of Ultimate ASI Loader;
+  the log names the loader and its version. Version information in the mod's files.
+- Software mode: screen transitions are visible again on modern PCs; Direct3D: entering a
+  building unfolds it over the town ([Bugfix] TransitionMs, TransitionD3DUnfold).
+- Magic: the opposite school is weaker - Sun by night, Moon by day, Spirit for evil heroes,
+  Fiend for good ones ([ModMagic] OppositeWeaker).
+- Reset Adventures + loading a save no longer replays Gareth's dream; skipping the dream with
+  Esc still puts the whole story into the journal ([Bugfix] GarethAfterLoad, GarethSkipJournal).
+- Steal message names an unidentified item as the player sees it.
+- Log: even columns with the setting that wrote each line, faster writing.
+- All mod files are in English only.
+
+Upgrading from v16.97: copy the new archive over the old files. Your mod_andRogues_fix.ini is
+replaced too - if you changed settings, keep a copy and move them over.
+
+FULL LIST OF CHANGES
 
 Everything is patched in memory: game files and saves are not changed.
 Every change can be turned off in mod_andRogues_fix.ini, one by one or by group ([Groups]).
@@ -9,6 +30,12 @@ STABILITY AND GRAPHICS
 - Many crashes and hangs fixed: starting outside the game folder, text and model
   drawing, town map clicks, Alt+F4, multiplayer.
 - Frame rate cap (60 fps): lifts and platforms no longer drop the party, no wasted CPU.
+- Software mode: screen transitions (building unfolding, fades) are visible again on modern PCs ([Bugfix] TransitionMs).
+- Direct3D: entering a building unfolds it over the town as in software mode ([Bugfix] TransitionD3DUnfold).
+- Magic: Sun spells are weaker by night and Moon spells by day (outdoors), Spirit spells for evil heroes and Fiend spells for good ones - the mirror of the existing bonus ([ModMagic] OppositeWeaker).
+- The log is now in even columns: time | thread | the setting (ini key) that wrote the line | text.
+- The log is written faster, most noticeable on Windows 98.
+- Steal message: an unidentified item is named as the player sees it ("?Scroll?"), not by its real name.
 - Modern mice: high-rate mice work, the cursor behaves, no exclusive mouse capture.
 - Direct3D: rain is visible (it was never drawn in this mode).
 - Shop and guild strips: the scroll arrows are shown only when there is something to scroll to ([QoL] ListArrowsHide).
@@ -22,12 +49,26 @@ STABILITY AND GRAPHICS
 - Crash protection: a failing mod change turns itself off instead of crashing the game.
 - Diagnostic log and crash dumps for bug reports.
 
+WINDOWS 98 TO 11 - ONE BUILD
+- One build of the mod for Windows 98, ME, 2000, XP, Vista, 7, 8, 10 and 11. Two archives: for Windows 7-11
+  with dgVoodoo, for Windows 98-XP without it.
+- The mod runs on the game's original system: tested on a Pentium II 350 with Windows 98 SE.
+- Its own small loader (dinput.dll) instead of Ultimate ASI Loader, on every system.
+- Version information in the mod's files (file Properties - Details).
+- The log names the loader that started the mod (the mod's own, Ultimate ASI Loader or another) and its version.
+- The GOG mouse (it froze the whole computer on Windows 98) is replaced by the mouse of the
+  official 1.0 patch ([Win98] GogMouseRevert).
+- Safer sound start on some sound cards ([Win98] MilesKeepDirectSound).
+
 BUG FIXES
 - Quests and NPCs: broken rewards, repeatable rewards and endless wishes fixed; quest
   items no longer lost in walls or in full inventories; NPCs remember what you did.
 - Exploits closed: buying back or stealing quest items, endless merchant profit,
   farming summoned creatures, trading from across the map.
 - Training: every level-up counts, even when several come at once.
+- Reset Adventures followed by loading a save no longer replays Gareth's dream over the loaded game
+  (it set the world clock back to the start) ([Bugfix] GarethAfterLoad).
+- Gareth's dream skipped with Esc: the whole story still goes to the journal ([Bugfix] GarethSkipJournal).
 - Warlocks also get the Sun and Stone spell books.
 - Long skill and trait lists no longer break the screen - they scroll.
 - Carrying capacity, Gallantry, Leadership and other values calculated correctly.
